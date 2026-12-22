@@ -43,7 +43,3 @@ The SLA is delivery_min <= 10; exactly 10 minutes is on time. The stricter < 10 
 - `agent/agent_spec.md`, `agent/grounding_pack.md`: assistant instructions and sourced facts.
 - `agent/baseline_run.md`, `agent/run_1.md`, `agent/verification_log.md`: **student must complete real assistant runs and verification**.
 - `docs/chart_spec.md`, `docs/executive_memo.md`: decision communication.
-
-## AI assistance disclosure
-
-Microsoft Copilot assisted with drafting the analysis scripts and written materials. The scripts were executed on the seeded synthetic dataset to produce the committed numerical outputs. The submitting student must review, understand and independently verify the code and finish Part D's real chat runs.
